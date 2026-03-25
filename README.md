@@ -29,7 +29,7 @@ Funcionalidades Implementadas:
 [x] Interface de usuário (HUD) com score em tempo real.
 
 📸 Screenshots
-![Dodge the Creeps Gameplay](dodge.png)
+![Dodge the Creeps Gameplay](screenshots/dodge.png)
 
 ⚖️ Créditos e Licenças
 Trilha Sonora: "House In a Forest Loop" por HorrorPen (CC-BY 3.0).
