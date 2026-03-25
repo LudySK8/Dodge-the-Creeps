@@ -28,7 +28,6 @@ Funcionalidades Implementadas:
 
 [x] Interface de usuário (HUD) com score em tempo real.
 
-📸 Screenshots
 ![Dodge the Creeps Gameplay](screenshots/dodge.png)
 
 ⚖️ Créditos e Licenças
