@@ -1,31 +1,39 @@
 # Dodge the Creeps
 
-This is a simple game where your character must move
-and avoid the enemies for as long as possible.
+🎮 Dodge the Creeps - Godot Engine
+Este é o meu primeiro projeto desenvolvido na Godot Engine. Embora baseado no tutorial clássico da documentação, este repositório reflete minha jornada de aprendizado ao escrever cada script do zero, explorando a lógica de sinais, nós e o ciclo de vida da engine.
 
-This is a finished version of the game featured in the
-["Your first 2D game"](https://docs.godotengine.org/en/latest/getting_started/first_2d_game/index.html)
-tutorial in the documentation. For more details,
-consider following the tutorial in the documentation.
+Este projeto serve como base de estudos para as aulas de Godot, Robótica e Redes que iniciarei em breve.
 
-Language: GDScript
+🚀 Tecnologias e Conceitos Aplicados
+Engine: Godot 4.x
+
+Linguagem: GDScript (com lógica adaptável para C#/.NET)
 
 Renderer: Compatibility
 
-Note: There is a C# version available [here](https://github.com/godotengine/godot-demo-projects/tree/master/mono/dodge_the_creeps).
+Conceitos de POO: Encapsulamento de cenas, herança de nós e comunicação via Sinais (Signals).
 
-Check out this demo on the asset library: https://godotengine.org/asset-library/asset/515
+Matemática para Jogos: Vetores 2D para movimentação e spawn aleatório em trajetórias lineares.
 
-## Screenshots
+🕹️ O Jogo
+O objetivo é simples: sobreviva o maior tempo possível desviando dos inimigos que surgem de direções aleatórias.
 
-![GIF from the documentation](https://docs.godotengine.org/en/latest/_images/dodge_preview.gif)
+Funcionalidades Implementadas:
+[x] Movimentação do player em 8 direções com animações.
 
-![Screenshot](screenshots/dodge.png)
+[x] Sistema de colisão com detecção de Game Over.
 
-## Copying
+[x] Geração randômica de inimigos com variação de velocidade.
 
-`art/House In a Forest Loop.ogg` Copyright &copy; 2012 [HorrorPen](https://opengameart.org/users/horrorpen), [CC-BY 3.0: Attribution](http://creativecommons.org/licenses/by/3.0/). Source: https://opengameart.org/content/loop-house-in-a-forest
+[x] Interface de usuário (HUD) com score em tempo real.
 
-Images are from "Abstract Platformer". Created in 2016 by kenney.nl, [CC0 1.0 Universal](http://creativecommons.org/publicdomain/zero/1.0/). Source: https://www.kenney.nl/assets/abstract-platformer
+📸 Screenshots
+![Dodge the Creeps Gameplay](dodge.png)
 
-Font is "Xolonium". Copyright &copy; 2011-2016 Severin Meyer <sev.ch@web.de>, with Reserved Font Name Xolonium, SIL open font license version 1.1. Details are in `fonts/LICENSE.txt`.
+⚖️ Créditos e Licenças
+Trilha Sonora: "House In a Forest Loop" por HorrorPen (CC-BY 3.0).
+
+Assets de Arte: "Abstract Platformer" por kenney.nl (CC0 1.0).
+
+Fonte: "Xolonium" por Severin Meyer (SIL Open Font License).
